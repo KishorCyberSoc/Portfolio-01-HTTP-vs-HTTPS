@@ -47,14 +47,15 @@ Encryption ensures "confidentiality, integrity, and security" of communication.
 📸 Example captures from Wireshark:  
 
 "1. HTTP – Readable GET Request"  
-![HTTP Screenshot](screenshots/https-packet.png)  
+![HTTP Screenshot](screenshots/http.png)  
 
 
 "2. HTTPS – Encrypted TLS Data"
-![HTTPS Screenshot](screenshots/https-packet.png)  
+![HTTPS Screenshot](screenshots/https.png)  
 
 ---
 
 🔹 Conclusion
 This hands-on task highlighted the difference between "encrypted and unencrypted communication".  
 It gave me practical experience in "packet analysis with Wireshark", and reinforced the importance of "encryption in modern cybersecurity".
+
